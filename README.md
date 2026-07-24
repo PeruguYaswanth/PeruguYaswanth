@@ -64,9 +64,9 @@
 
 | Project | Tech Stack | Live Demo |
 |---------|-----------|-----------|
-| 💼 **HR Employee Login System** | React.js, FastAPI, MongoDB | [Live 🔗](https://portfolio-yaxz-git-master-peruguyaswanths-projects.vercel.app) |
-| ✅ **To-Do List App** | React.js, FastAPI, MongoDB | [Live 🔗](https://portfolio-yaxz-git-master-peruguyaswanths-projects.vercel.app) |
-| 🌐 **SlickBot Website Clone** | React.js, HTML, CSS | [Live 🔗](https://portfolio-yaxz-git-master-peruguyaswanths-projects.vercel.app) |
+| 💼 **HR Employee Login System** | React.js, FastAPI, MongoDB |[Live 🔗]https://hr-employee-login-system.vercel.app/|
+| ✅ **To-Do List App** | React.js, FastAPI, MongoDB | [Live 🔗]https://to-do-list-2-8tq2.onrender.com/|
+| 🌐 **SlickBot Website Clone** | React.js, HTML, CSS | [Live 🔗]https://slickbot-site.vercel.app/ |
 | 🎮 **Tic-Tac-Toe Game** | Python | [GitHub 🔗](https://github.com/PeruguYaswanth) |
 | 🧑‍💻 **Portfolio Website** | React.js, Vite | [Live 🔗](https://portfolio-yaxz-git-master-peruguyaswanths-projects.vercel.app) |
 
